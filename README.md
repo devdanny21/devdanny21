@@ -58,7 +58,7 @@ I engineer end-to-end systems ranging from high-engagement mechanics and monetiz
 
 **🔭 Actively Learning:**
 - Advanced Server Administration with Ubuntu
-- Overall Linux OS (Kali,Arch)
+- Overall Linux OS (Mostly Ubuntu Server Distros)
 - Oracle DB SQL
 - Advanced Python
 
