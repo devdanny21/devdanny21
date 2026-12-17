@@ -25,7 +25,7 @@ I engineer end-to-end systems ranging from high-engagement mechanics and monetiz
 **Languages & Core**  
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,html,css,bash,powershell,mysql" />
+    <img src="https://skillicons.dev/icons?i=python,html,css,bash,powershell,mysql,markdown" />
   </a>
 </p>
 
@@ -39,7 +39,7 @@ I engineer end-to-end systems ranging from high-engagement mechanics and monetiz
 **Tools & Workflow**  
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode,figma,discord,bots,robloxstudio,grafana,raspberrypi,ae" />
+    <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode,figma,discord,bots,robloxstudio,grafana,raspberrypi,vim,ae" />
   </a>
 </p>
 
